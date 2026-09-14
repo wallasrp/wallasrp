@@ -31,13 +31,7 @@ Meu objetivo é evoluir constantemente como desenvolvedor, colocando em prática
 
 * C#
 * Programação Orientada a Objetos (POO)
-* Estruturas de Dados
-* Tratamento de Exceções
-* SQL
-* APIs REST
-* JSON
-* SOLID
-* Clean Code
+
 
 ### 🛠️ Conceitos que venho praticando
 
