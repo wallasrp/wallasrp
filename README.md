@@ -23,14 +23,6 @@ Meu objetivo é evoluir constantemente como desenvolvedor, colocando em prática
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
   />
 
-<img
- align="left"
- alt="SQL"
- title="SQL"
- width="40px"
- src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
-/>
-
 </div>
 
 <br clear="left"/>
