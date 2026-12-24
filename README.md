@@ -1,66 +1,71 @@
 # 👨🏻‍💻 Wallas Rodrigues Pereira
 
-### `Estudante de Sistemas de Informação | Desenvolvedor C#`
+### `Estudante de Sistemas de Informação | Desenvolvedor em formação`
 
 Olá! Me chamo **Wallas Rodrigues Pereira**, tenho 23 anos e sou estudante de **Sistemas de Informação na PUC Minas**.
 
-Atualmente, estou focado em construir uma base sólida em **desenvolvimento de software**, principalmente utilizando **C#**, estudando desde os fundamentos da linguagem até conceitos de **Programação Orientada a Objetos, estruturas de dados, tratamento de exceções e boas práticas de código**.
+Atualmente, estou focado em construir uma base sólida em **desenvolvimento de software**, tendo **C#** como minha principal linguagem de estudo. Venho aprofundando meus conhecimentos desde os fundamentos da linguagem até conceitos de **Programação Orientada a Objetos, estruturas de dados, algoritmos, tratamento de exceções e boas práticas de programação**.
 
-Também venho estudando **SQL** e me preparando para avançar para o desenvolvimento de **APIs REST**, buscando entender não apenas como escrever código, mas também como estruturar sistemas de forma organizada, legível e escalável.
+Recentemente, comecei a estudar **Java e SQL**, buscando ampliar meus conhecimentos em programação, compreender diferentes linguagens e desenvolver uma base cada vez mais completa em desenvolvimento de software.
 
-Meu objetivo é evoluir constantemente como desenvolvedor, colocando em prática os conceitos que estudo através de projetos e exercícios.
+Tenho interesse em desenvolvimento **backend** e pretendo avançar gradualmente para tecnologias como **ASP.NET Core, APIs REST e Entity Framework Core**, sempre buscando compreender não apenas como desenvolver soluções, mas também como estruturar códigos de maneira organizada, legível e eficiente.
+
+Meu objetivo é evoluir constantemente como desenvolvedor, transformando os conhecimentos adquiridos em projetos práticos e aprimorando minhas habilidades ao longo dessa jornada.
 
 ---
 
 ### 🚀 Linguagens e Tecnologias
 
-<div>
-  <img
-    align="left"
-    alt="C#"
-    title="C#"
-    width="40px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
-  />
+\<div>
+&#x20; \<img align="left" alt="C#" title="C#" width="40px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg)" />
+&#x20; \<img align="left" alt="Java" title="Java" width="40px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg)" />
+&#x20; \<img align="left" alt="SQL" title="SQL" width="40px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" />
+\</div>
 
-</div>
-
-<br clear="left"/>
+\<br clear="left"/>
 
 ### 📚 Atualmente estudando
 
-* C#
-* Programação Orientada a Objetos (POO)
-
+- C#
+- Java
+- SQL
+- Programação Orientada a Objetos (POO)
+- Estruturas de Dados e Algoritmos
 
 ### 🛠️ Conceitos que venho praticando
 
-* Classes, objetos e encapsulamento
-* Propriedades e construtores
-* `List`, `Dictionary`, `Hashtable` e arrays
-* Matrizes e manipulação de coleções
-* Métodos `static`
-* `Guid`, `DateTime`, `enum` e tipos primitivos
-* Validação e tratamento de erros
-* Leitura e manipulação de arquivos
-* Organização e responsabilidade de métodos
-* Análise de complexidade e Big O
+- Classes, objetos e encapsulamento
+- Herança, abstração e polimorfismo
+- Propriedades, getters, setters e construtores
+- `List`, `Dictionary`, `Hashtable` e arrays
+- Matrizes e manipulação de coleções
+- Métodos `static`
+- `Guid`, `DateTime`, `enum` e tipos primitivos
+- Validação e tratamento de exceções
+- Leitura e manipulação de arquivos
+- Organização de código e responsabilidade de métodos
+- Análise de complexidade e Big O
+- Fundamentos de bancos de dados e SQL
 
 ### 🎯 Objetivo
 
-Construir uma base sólida como desenvolvedor, evoluindo gradualmente em **C# e desenvolvimento backend**, enquanto desenvolvo projetos que me permitam aplicar na prática os conceitos estudados.
+Construir uma base sólida como desenvolvedor de software, evoluindo principalmente em **C# e desenvolvimento backend**, sem deixar de explorar outras linguagens e tecnologias.
+
+Busco constantemente aprimorar meus conhecimentos, desenvolver projetos e aplicar na prática os conceitos estudados.
 
 ---
 
 ### 📌 Projetos
 
-Aqui você encontrará projetos desenvolvidos durante minha jornada de aprendizado, incluindo exercícios e aplicações utilizando **C#**, **POO**, **estruturas de dados** e **SQL**.
+Aqui você encontrará projetos desenvolvidos durante minha jornada de aprendizado, incluindo exercícios e aplicações envolvendo **C#, Java, SQL, Programação Orientada a Objetos e estruturas de dados**.
 
-Estou constantemente revisando e melhorando projetos antigos para aplicar novos conhecimentos e boas práticas.
+**☕ Java**
+- [Java Programs](https://github.com/wallasrp/java.program) — Repositório dedicado aos meus estudos e exercícios desenvolvidos em Java.
 
----
+**💻 C#**
+- [Biblioteca](https://github.com/wallasrp/biblioteca) — Projeto desenvolvido para praticar conceitos de Programação Orientada a Objetos em C#.
 
-### 📫 Contato
+Também procuro revisitar e aprimorar projetos anteriores, aplicando novos conhecimentos, melhorando a organização do código e desenvolvendo soluções cada vez melhores.
 
 ### 📫 Contato
 
