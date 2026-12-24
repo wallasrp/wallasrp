@@ -16,11 +16,13 @@ Meu objetivo é evoluir constantemente como desenvolvedor, transformando os conh
 
 ### 🚀 Linguagens e Tecnologias
 
-\<div>
-&#x20; \<img align="left" alt="C#" title="C#" width="40px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg)" />
-&#x20; \<img align="left" alt="Java" title="Java" width="40px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg)" />
-&#x20; \<img align="left" alt="SQL" title="SQL" width="40px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" />
-\</div>
+<div>
+  <img align="left" alt="C#" title="C#" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
+  <img align="left" alt="Java" title="Java" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+  <img align="left" alt="SQL" title="SQL" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+</div>
+
+<br clear="left"/>
 
 \<br clear="left"/>
 
